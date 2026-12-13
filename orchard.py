@@ -1,6 +1,6 @@
 """Group orchard sensor readings into fixed time intervals."""
 
-WINDOW_MINUTES = 13
+WINDOW_MINUTES = 37
 
 
 def window_start(minute):
